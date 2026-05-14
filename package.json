@@ -2,8 +2,8 @@
   "name": "sharea",
   "version": "1.0.0",
   "scripts": {
-    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
-    "start": "concurrently \"npm start --prefix backend\" \"npm run build --prefix frontend && npm run preview --prefix frontend\""
+    "dev": "concurrently \"npm run dev --prefix Backend\" \"npm run dev --prefix Frontend\"",
+    "start": "concurrently \"npm start --prefix Backend\" \"npm run build --prefix Frontend && npm run preview --prefix Frontend\""
   },
   "devDependencies": {
     "concurrently": "^9.2.1"
